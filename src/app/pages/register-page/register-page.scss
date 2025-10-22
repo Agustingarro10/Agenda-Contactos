@@ -1,0 +1,60 @@
+.pagina-registro{
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  background: linear-gradient(180deg, #fff8f2 0%, #fff1e3 100%);
+  color: #2b1f17;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Topbar */
+.barra-superior{
+  height: 56px; display: flex; align-items: center; padding: 0 20px;
+  border-bottom: 1px solid #ffd5b0; background: #fffaf6;
+}
+.logo{ font-weight: 800; color: #ff8f1f; }
+.acciones{ margin-left: auto; }
+.acciones a{ color: #ff8f1f; text-decoration: none; font-weight: 700; }
+.acciones a:hover{ text-decoration: underline; }
+
+/* Zona form */
+.zona-form{
+  flex: 1; display: flex; justify-content: center; padding: 40px 16px 60px;
+}
+
+/* Tu contenedor original con estilo nuevo */
+.contenedor-registro{
+  width: 100%; max-width: 820px; display: flex; flex-direction: column; gap: 14px;
+  background: #ffffff; border: 1px solid #ffd9b8; border-radius: 12px; padding: 28px;
+  box-shadow: 0 10px 24px rgba(255, 143, 31, .16);
+}
+
+.contenedor-registro > h1{
+  font-size: 24px; margin: 0 0 6px 0; color: #ff8f1f; text-align: center;
+}
+
+/* Form */
+.formulario-registro{ display: flex; flex-direction: column; gap: 14px; }
+
+.campo{ display: flex; flex-direction: column; gap: 6px; }
+.campo label{ font-size: 14px; color: #3b2a1f; }
+.campo input{
+  height: 42px; padding: 0 12px; border: 1px solid #d9c4b5; border-radius: 8px;
+  background: #fffaf6; color: #2b1f17; font-size: 15px;
+}
+.campo input:focus{ outline: 2px solid #ff8f1f; }
+
+.error{ margin: 2px 0 0; color: #cf2c18; font-size: 13px; }
+
+/* Botón */
+button{
+  align-self: flex-start; height: 44px; padding: 0 18px;
+  border: 0; border-radius: 8px; background: #ff8f1f; color: #fff;
+  font-weight: 800; font-size: 15px; cursor: pointer; transition: .2s ease;
+}
+button:hover{ background: #ff7a00; }
+button:disabled{ opacity: .6; cursor: not-allowed; }
+
+.ayuda{ margin-top: 6px; font-size: 14px; color: #4a3528; }
+.ayuda a{ color: #ff8f1f; text-decoration: none; font-weight: 700; }
+.ayuda a:hover{ text-decoration: underline; }
+

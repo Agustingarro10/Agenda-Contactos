@@ -1,0 +1,21 @@
+<!-- envuelve el contenido del detalle con una sección -->
+<section class="detalle">
+  <h1>{{contacto!.firstName}} {{contacto!.lastName}}</h1>
+
+  <div class="info">
+    <p><strong>Email:</strong> {{contacto!.email}}</p>
+    <p><strong>Teléfono:</strong> {{contacto!.number}}</p>
+    @if (contacto!.isFavorite) { <span class="estrella">★ Favorito</span> }
+  </div>
+
+  <div class="acciones">
+    @if (contacto!.isFavorite) {
+      <button (click)="toggleFavorite()">Quitar favorito</button>
+    } @else {
+      <button (click)="toggleFavorite()">Marcar como favorito</button>
+    }
+
+    <a [routerLink]="['/contacts', idContacto(), 'edit']" class="btn-link">Editar</a>
+    <button class="btn-borde" (click)="deleteContact()">Eliminar</button>
+  </div>
+</section>

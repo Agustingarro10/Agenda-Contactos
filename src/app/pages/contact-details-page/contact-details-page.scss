@@ -1,0 +1,117 @@
+/* Fondo general claro y tipografía */
+:host {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+  background: #fdf6ef; /* blanco crema */
+  color: #3a2b1a;      /* marrón suave para texto */
+  min-height: 100%;
+}
+
+/* Tarjeta del detalle */
+.detalle {
+  width: 960px;
+  max-width: 100%;
+  background: #ffffff;
+  border: 1px solid #ffe0c2;   /* borde suave naranja claro */
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Título (nombre y apellido) */
+.detalle h1 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.2;
+  color: #c15a00; /* naranja tostado */
+  border-bottom: 3px solid #ff8a00; /* naranja principal */
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+/* Bloque de info (email / teléfono / estrella) */
+.info {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.info p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.info strong {
+  color: #6b4a2f; /* un poco más oscuro para la etiqueta */
+}
+
+.estrella {
+  font-size: 14px;
+  background: #fff3e6;
+  color: #d06800;
+  border: 1px solid #ffd0a6;
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+/* Acciones (fav / editar / eliminar) */
+.acciones {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+/* Botón naranja sólido */
+.acciones button {
+  height: 40px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 8px;
+  background: #ff8a00;      /* naranja principal */
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 80ms ease, filter 120ms ease;
+}
+
+.acciones button:hover { filter: brightness(1.05); }
+.acciones button:active { transform: translateY(1px); }
+
+/* Botón con borde (para Eliminar) */
+.acciones .btn-borde {
+  background: #ffffff;
+  color: #c74700;
+  border: 2px solid #ffc49a;
+}
+
+.acciones .btn-borde:hover {
+  filter: none;
+  background: #fff7f1;
+}
+
+/* Link tipo botón (Editar) */
+.acciones .btn-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  background: #ffe9d6;
+  color: #b85600;
+  font-weight: 600;
+  border: 1px solid #ffd9be;
+  transition: background 120ms ease, transform 80ms ease;
+}
+
+.acciones .btn-link:hover { background: #ffe0c5; }
+.acciones .btn-link:active { transform: translateY(1px); }
+

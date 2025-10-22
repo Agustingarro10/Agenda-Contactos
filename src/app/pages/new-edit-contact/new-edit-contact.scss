@@ -1,0 +1,94 @@
+#container.card{
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px;
+  background: #fff7ef;            
+  color: #2b1f17;
+}
+
+#container.card h2{
+  width: 780px;
+  max-width: 100%;
+  margin: 0 auto 12px auto;
+  padding-bottom: 8px;
+  border-bottom: 4px solid #ff8f1f; 
+  font-size: 28px;
+}
+
+form{
+  width: 780px;
+  max-width: 100%;
+  background: #ffffff;
+  border: 1px solid #ffd7b2;
+  border-radius: 8px;
+  padding: 18px;
+  display: flex;              
+  flex-direction: column;
+  gap: 14px;
+}
+
+form > div{
+  display: flex;              
+  flex-direction: column;
+  gap: 6px;
+}
+
+label{
+  font-size: 14px;
+  font-weight: 700;
+  color: #7a4d2c;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"]{
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #e8c6a4;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #2b1f17;
+}
+
+input[type="checkbox"]{
+  width: 18px;
+  height: 18px;
+}
+
+.error{
+  color: #c04610; 
+  font-size: 13px;
+  margin: 2px 0 0 2px;
+}
+
+
+.ng-invalid.ng-dirty,
+.ng-invalid.ng-touched{
+  border-color: #ff8f1f !important;
+  box-shadow: 0 0 0 2px rgba(255,143,31,.15);
+}
+
+
+button{
+  height: 44px;
+  border: 0;
+  border-radius: 8px;
+  background: #ff8f1f;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled{
+  background: #ffcea1;
+  cursor: not-allowed;
+}
+
+app-spinner{ margin-left: 8px; }
+
+
+
+
+

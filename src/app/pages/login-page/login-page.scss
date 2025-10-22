@@ -1,0 +1,132 @@
+.inicio-sesion {
+  min-height: 100vh;
+  display: flex;
+  background: linear-gradient(135deg, #fff7f0 0%, #fef2e8 100%);
+  color: #2b1f17;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Panel izquierdo */
+.lado-izquierdo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+  background: linear-gradient(180deg, #ffb86c 0%, #ff9234 100%);
+  color: #fff;
+}
+
+.lado-izquierdo h1 {
+  font-size: 40px;
+  margin: 0 0 10px 0;
+}
+
+.lado-izquierdo p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Panel derecho */
+.lado-derecho {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+}
+
+/* Formulario */
+.formulario-inicio {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: #ffffff;
+  border: 1px solid #ffe0c2;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(255, 146, 52, 0.25);
+}
+
+.formulario-inicio h2 {
+  margin: 0 0 6px 0;
+  font-size: 24px;
+  color: #ff9234;
+  text-align: center;
+}
+
+/* Campos */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  font-size: 14px;
+  color: #3b2a1f;
+}
+
+.campo input {
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #d9c4b5;
+  border-radius: 8px;
+  background: #fffaf6;
+  color: #2b1f17;
+  font-size: 15px;
+}
+
+.campo input:focus {
+  outline: 2px solid #ff9234;
+}
+
+.error {
+  margin: 2px 0 0 0;
+  color: #d3321d;
+  font-size: 13px;
+}
+
+/* Botón */
+button {
+  height: 44px;
+  border: 0;
+  border-radius: 8px;
+  background: #ff9234;
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #ff7b00;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Texto auxiliar */
+.ayuda {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 14px;
+  color: #4a3528;
+}
+
+.ayuda a {
+  color: #ff9234;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ayuda a:hover {
+  text-decoration: underline;
+}
+
+
